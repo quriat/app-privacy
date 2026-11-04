@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airport Guide Map Support</title>
+  <meta name="description" content="Airport Guide Map support — step-by-step airport guides, live flight tracking, and help.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy:#0a0f1c; --navy-light:#121a2b; --gold:#c9a227; --gold-light:#e3c259; --white:#f8f9fa; --muted:#9aa4b2; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { min-height:100vh; background:linear-gradient(135deg,var(--navy) 0%,#070a12 100%); font-family:'Inter',sans-serif; color:var(--white); padding:32px 20px 64px; }
+    .wrap { max-width:720px; margin:0 auto; }
+    .brand { text-align:center; margin-bottom:28px; }
+    .brand .app { font-family:'Cormorant Garamond',serif; font-size:34px; font-weight:700; color:var(--gold-light); }
+    .brand .sub { color:var(--muted); font-size:13px; letter-spacing:2px; text-transform:uppercase; margin-top:4px; }
+    .card { background:linear-gradient(180deg,var(--navy-light) 0%,rgba(10,15,28,.98) 100%); border:1px solid rgba(201,162,39,.25); border-radius:20px; padding:36px 32px; box-shadow:0 24px 80px rgba(0,0,0,.5); margin-bottom:20px; }
+    h1 { font-family:'Cormorant Garamond',serif; font-size:30px; color:var(--gold-light); margin-bottom:16px; }
+    h2 { font-family:'Cormorant Garamond',serif; font-size:22px; color:var(--gold-light); margin:26px 0 12px; }
+    h2:first-of-type { margin-top:0; }
+    p, li { line-height:1.75; color:#dfe4ea; font-size:15.5px; }
+    p { margin-bottom:14px; }
+    ul { margin:0 0 6px 20px; }
+    li { margin-bottom:8px; }
+    a { color:var(--gold-light); }
+    .foot { text-align:center; color:var(--muted); font-size:13px; margin-top:28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="app">Airport Guide Map</div>
+      <div class="sub">Support</div>
+    </div>
+    <div class="card">
+      <h1>Airport Guide Map Support</h1>
+      <p>Airport Guide Map walks you through any airport step by step on a clear terminal map — entrance to your exact gate on departure, and off the plane to your named baggage carousel on arrival. One price ($0.99), no ads, no account — and nothing about you is collected.</p>
+
+      <h2>What's inside</h2>
+      <ul>
+        <li><strong>Departures guide</strong> — a visual route on the terminal map: entrance → check-in → security → your gate, with an animated walkthrough.</li>
+        <li><strong>Arrivals Mode</strong> — from your arrival gate to your actual baggage carousel number.</li>
+        <li><strong>Connection verdicts</strong> — COMFORTABLE, TIGHT, or RISKY, based on the real walking time between your two gates.</li>
+        <li><strong>Live flight tracking</strong> — track a flight by number for its route, departure gate, and live position.</li>
+        <li><strong>Airport status</strong> — FAA ground delays and airport weather on the same screen.</li>
+        <li><strong>Coverage</strong> — 21 major airports with detailed guides, plus standard guides for 1,151 more airports worldwide.</li>
+      </ul>
+
+      <h2>Common questions</h2>
+      <ul>
+        <li><strong>Do I need an account?</strong> No. There are no accounts and no sign-in.</li>
+        <li><strong>Does it work offline?</strong> Yes — the airport database and guides live in the app. Live flight positions, delay, and weather data refresh when you have a connection.</li>
+        <li><strong>What is the optional FlightAware key?</strong> In Settings you can add your own free FlightAware AeroAPI key for extra flight detail. It is stored only on your device, used only for your own lookups, and no feature requires it.</li>
+        <li><strong>What data do you collect?</strong> None. Saved guides and settings stay on your device; the app contacts public flight and weather data services only for the airport or flight you are viewing.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>Need help? Email <a href="mailto:ava@avalimo.net">ava@avalimo.net</a> and we'll get back to you.</p>
+    </div>
+    <div class="foot">Airport Guide Map · Entrance to your exact gate · avalimo.net</div>
+  </div>
+</body>
+</html>
